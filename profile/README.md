@@ -42,6 +42,7 @@ Import them from **Admin → Nests → Import Egg**.
 
 ## Built with
 
+<p>
 <img src="https://img.shields.io/badge/PHP-0f4b92?style=flat-square&logo=php&logoColor=white" alt="PHP">
 <img src="https://img.shields.io/badge/Laravel-0f4b92?style=flat-square&logo=laravel&logoColor=white" alt="Laravel">
 <img src="https://img.shields.io/badge/TypeScript-0f4b92?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
@@ -50,6 +51,7 @@ Import them from **Admin → Nests → Import Egg**.
 <img src="https://img.shields.io/badge/Docker-0f4b92?style=flat-square&logo=docker&logoColor=white" alt="Docker">
 <img src="https://img.shields.io/badge/Nginx-0f4b92?style=flat-square&logo=nginx&logoColor=white" alt="Nginx">
 <img src="https://img.shields.io/badge/Linux-0f4b92?style=flat-square&logo=linux&logoColor=white" alt="Linux">
+</p>
 
 ## Contribute
 
