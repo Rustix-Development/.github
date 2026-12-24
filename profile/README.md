@@ -4,7 +4,7 @@
 
 # Rustix Development
 
-Rustix builds the hardware, infrastructure and backend behind game server communities. What we can share, we open source: free, MIT licensed extensions and eggs for [Pterodactyl](https://pterodactyl.io), built for and run on real hosting.
+Rustix builds the hardware, infrastructure and backend behind game server communities. What we can share, we open source: free, MIT licensed extensions and eggs for [Pterodactyl](https://pterodactyl.io), built for and run on real hosting. See them all at [rustix.xyz/open-source](https://rustix.xyz/open-source/).
 
 ---
 
@@ -60,4 +60,5 @@ Know a game well? Write a guide for it in **[pterodactyl-egg-guides](https://git
 ## Links
 
 <a href="https://rustix.xyz"><img src="https://img.shields.io/badge/Website-rustix.xyz-0f4b92?style=flat-square&labelColor=061a42" alt="Website: rustix.xyz"></a>
+<a href="https://rustix.xyz/open-source/"><img src="https://img.shields.io/badge/Open_Source-rustix.xyz/open--source-0f4b92?style=flat-square&labelColor=061a42" alt="Open Source: rustix.xyz/open-source"></a>
 <a href="https://github.com/Mkkbeydoun"><img src="https://img.shields.io/badge/Maintainer-@Mkkbeydoun-0f4b92?style=flat-square&labelColor=061a42&logo=github&logoColor=white" alt="Maintainer: @Mkkbeydoun"></a>
